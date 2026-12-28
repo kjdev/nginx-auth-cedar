@@ -5,6 +5,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-29
+
 ### Dependencies
 
 - Bump the `nxe-cedar` submodule from 0.3.0 to 0.4.0
