@@ -5,6 +5,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Dependencies
+
+- Bump the `nxe-cedar` submodule from 0.3.0 to 0.4.0
+- Bump the `nxe-phase` submodule from 0.1.0 to 0.2.0
+  - Includes a fix that retries the handler registry reset after a partial initialization failure
+
 ## [0.4.0] - 2026-09-02
 
 ### Changed
